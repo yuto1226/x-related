@@ -1,0 +1,18 @@
+{
+  "name": "Salesforce Daily",
+  "short_name": "SF Daily",
+  "description": "昨日の X (Twitter) の Salesforce 関連投稿をまとめて読めるアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#00A1E0",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
